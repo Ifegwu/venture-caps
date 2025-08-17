@@ -1,0 +1,49 @@
+Country,Year,ICO (%),NRB
+China,2017,N/A,229299
+China,2018,N/A,228559
+China,2019,11,211960
+China,2020,8,232064
+China,2021,7,N/A
+China,2022,9,N/A
+China,2023,10,N/A
+China,2024,9,N/A
+Germany,2017,0.5,71801
+Germany,2018,1.6,72844
+Germany,2019,4,73991
+Germany,2020,6,72774
+Germany,2021,6,82991
+Germany,2022,12,74773
+Germany,2023,12,N/A
+Germany,2024,13,N/A
+India,2017,N/A,107492
+India,2018,N/A,117834
+India,2019,8,128565
+India,2020,8,142000
+India,2021,10,167606
+India,2022,22,173114
+India,2023,27,N/A
+India,2024,22,N/A
+Nigeria,2017,N/A,78540
+Nigeria,2018,N/A,86309
+Nigeria,2019,28,90748
+Nigeria,2020,32,97988
+Nigeria,2021,42,129980
+Nigeria,2022,45,136961
+Nigeria,2023,47,N/A
+Nigeria,2024,N/A,N/A
+United Kingdom,2017,0.6,632517
+United Kingdom,2018,1.8,664974
+United Kingdom,2019,6,684874
+United Kingdom,2020,5,774854
+United Kingdom,2021,5,766688
+United Kingdom,2022,10,790311
+United Kingdom,2023,12,N/A
+United Kingdom,2024,13,N/A
+United States,2017,0.7,"733,286"
+United States,2018,2.1,"733,721"
+United States,2019,5,"770,523"
+United States,2020,7,"767,573"
+United States,2021,8,"839,297"
+United States,2022,15,"1,065,228"
+United States,2023,16,N/A
+United States,2024,16,N/A

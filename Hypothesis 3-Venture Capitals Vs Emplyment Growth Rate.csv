@@ -1,0 +1,49 @@
+Country,Year,VC( m'usd),EG (%ge)
+China,2017,56221.9,-0.68
+China,2018,131799.3,-0.62
+China,2019,69645.6,-0.89
+China,2020,80221.6,-2.53
+China,2021,116038.0,2.2
+China,2022,105600.2,-2.39
+China,2023,67254.7,0.37
+China,2024,68684.2,-0.56
+Germany,2017,1459.8,0.75
+Germany,2018,1772.3,0.74
+Germany,2019,2379.7,0.97
+Germany,2020,2134.7,-2.08
+Germany,2021,4691.6,0.16
+Germany,2022,3524.7,1.38
+Germany,2023,2650.4,0.36
+Germany,2024,2754.3,-0.73
+India,2017,1701.1,-0.36
+India,2018,1412.4,-0.4
+India,2019,3134.8,0.85
+India,2020,2789.2,-2.83
+India,2021,3795.9,3.53
+India,2022,3454.9,3.68
+India,2023,2359.5,2.72
+India,2024,2380.6,1.64
+Nigeria,2017,835.7,-0.25
+Nigeria,2018,24.4,-0.22
+Nigeria,2019,247.4,-0.13
+Nigeria,2020,104.1,-0.33
+Nigeria,2021,893.7,0.24
+Nigeria,2022,790.8,1.68
+Nigeria,2023,538.6,2.32
+Nigeria,2024,543.0,0.02
+United Kingdom,2017,2404.5,0.44
+United Kingdom,2018,2745.1,0.71
+United Kingdom,2019,3350.0,0.52
+United Kingdom,2020,3406.9,-0.98
+United Kingdom,2021,5176.4,-1.32
+United Kingdom,2022,3773.9,1.08
+United Kingdom,2023,3886.0,-0.46
+United Kingdom,2024,4083.2,-0.31
+United States,2017,83255.4,0.73
+United States,2018,137856.9,0.55
+United States,2019,135648.7,0.65
+United States,2020,156539.6,-6.51
+United States,2021,311767.0,2.85
+United States,2022,188026.9,2.28
+United States,2023,129095.4,0.47
+United States,2024,136576.8,-0.71
