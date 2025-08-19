@@ -67,35 +67,40 @@ The dataset shows considerable variation across countries:
 
 **Research Question**: Does equity-based crowdfunding positively affect GDP growth rate?
 
+**Regression Equation**: GDP Growth = β₀ + β₁(EBC) + ε
+
 **Results Summary:**
 - **Pooled Effect**: β = -0.0162, p = 0.4986 (Not significant)
 - **R²**: 0.2727 (27.27% variance explained)
 
 **Individual Country Results:**
 
-| Country | β Coefficient | P-value | R² | Significance |
-|---------|---------------|---------|----|--------------|
-| Nigeria | 163.5248 | 0.0420 | 0.5252 | **Significant** |
-| India | 2.3242 | 0.2103 | 0.2469 | Not significant |
-| China | 0.8855 | 0.9162 | 0.0020 | Not significant |
-| Germany | -0.0926 | 0.8009 | 0.0115 | Not significant |
-| UK | -0.0283 | 0.5383 | 0.0662 | Not significant |
-| US | 0.0252 | 0.4878 | 0.0834 | Not significant |
+| Country | β₀ (Intercept) | β₁ (Coefficient) | Intercept P-value | Coefficient P-value | R² | Significance |
+|---------|----------------|------------------|-------------------|---------------------|----|--------------|
+| Nigeria | -12.27 | 163.52 | 0.0701 | 0.0420 | 0.53 | **Significant** |
+| India | -29.63 | 2.32 | 0.2830 | 0.2103 | 0.25 | Not significant |
+| China | 4.03 | 0.89 | 0.7759 | 0.9162 | 0.002 | Not significant |
+| Germany | 5.01 | -0.09 | 0.7721 | 0.8009 | 0.011 | Not significant |
+| UK | 16.07 | -0.03 | 0.5063 | 0.5383 | 0.066 | Not significant |
+| US | -5.59 | 0.03 | 0.6292 | 0.4878 | 0.083 | Not significant |
 
 **Key Findings:**
 - Only Nigeria shows a significant positive relationship (p < 0.05)
-- The effect size in Nigeria is substantial (β = 163.52)
+- The effect size in Nigeria is substantial (β₁ = 163.52)
+- Nigeria's intercept (β₀ = -12.27) indicates negative baseline GDP growth when EBC = 0
 - Other countries show no significant relationship
 - Pooled analysis suggests no overall effect across countries
 
 **Interpretation:**
-The significant effect in Nigeria may be due to the country's lower baseline EBC levels, making any increase more impactful on GDP growth. The lack of significance in other countries suggests that EBC may not be a primary driver of GDP growth in more developed economies.
+The significant effect in Nigeria may be due to the country's lower baseline EBC levels, making any increase more impactful on GDP growth. The negative intercept in Nigeria suggests that without EBC funding, the country would experience negative GDP growth, highlighting the importance of alternative funding mechanisms in emerging markets.
 
 ---
 
 ### Hypothesis 2: Initial Coin Offerings → Newly Registered Businesses
 
 **Research Question**: Do initial coin offerings positively affect the number of newly registered businesses?
+
+**Regression Equation**: NRB Count = β₀ + β₁(ICO) + ε
 
 **Data Availability Issues:**
 - Significant missing data across countries
@@ -105,27 +110,23 @@ The significant effect in Nigeria may be due to the country's lower baseline EBC
 
 **Complete Cases Analysis Results:**
 
-| Country | β Coefficient | P-value | R² | Significance |
-|---------|---------------|---------|----|--------------|
-| US | 23,442.35 | 0.0052 | 0.8842 | **Significant** |
-| Nigeria | 2,838.69 | 0.0033 | 0.9935 | **Significant** |
-| UK | 15,875.34 | 0.0591 | 0.6309 | Marginally significant |
-| India | 2,306.38 | 0.2641 | 0.5416 | Not significant |
-| Germany | 321.26 | 0.5368 | 0.1022 | Not significant |
-
-**Alternative Analysis (ICO Presence Indicator):**
-- India: β = 40,158.25, p = 0.0676 (marginally significant)
-- Nigeria: β = 31,494.75, p = 0.1441 (not significant)
-- China: β = -6,917.00, p = 0.5627 (not significant)
+| Country | β₀ (Intercept) | β₁ (Coefficient) | Intercept P-value | Coefficient P-value | R² | Significance |
+|---------|----------------|------------------|-------------------|---------------------|----|--------------|
+| US | 670,584.50 | 23,442.35 | 0.0000 | 0.0052 | 0.88 | **Significant** |
+| Nigeria | 9,597.32 | 2,838.69 | 0.2546 | 0.0033 | 0.99 | **Significant** |
+| UK | 643,893.05 | 15,875.34 | 0.0000 | 0.0591 | 0.63 | Marginally significant |
+| India | 125,144.66 | 2,306.38 | 0.0246 | 0.2641 | 0.54 | Not significant |
+| Germany | 73,250.65 | 321.26 | 0.0000 | 0.5368 | 0.10 | Not significant |
 
 **Key Findings:**
 - **US and Nigeria show significant positive relationships**
 - **UK shows marginal significance**
 - **Effect sizes are substantial** (thousands of additional businesses)
-- **Mixed results across countries** suggest contextual factors matter
+- **US has highest baseline NRB count** (670,584 when ICO = 0)
+- **Nigeria has lowest baseline** but strongest relative effect
 
 **Interpretation:**
-The significant effects in the US and Nigeria suggest that ICOs can drive business formation, particularly in markets with different regulatory environments. The US effect may reflect its mature crypto ecosystem, while Nigeria's effect might indicate pent-up demand for alternative funding sources.
+The significant effects in the US and Nigeria suggest that ICOs can drive business formation, particularly in markets with different regulatory environments. The US effect may reflect its mature crypto ecosystem, while Nigeria's effect might indicate pent-up demand for alternative funding sources. The high baseline NRB count in the US suggests a robust entrepreneurial ecosystem independent of ICO funding.
 
 ---
 
@@ -133,20 +134,22 @@ The significant effects in the US and Nigeria suggest that ICOs can drive busine
 
 **Research Question**: Does venture capital positively affect employment growth rate?
 
+**Regression Equation**: Employment Growth = β₀ + β₁(VC) + ε
+
 **Results Summary:**
 - **Pooled Effect**: β = 0.000013, p = 0.1524 (Not significant)
 - **R²**: 0.1369 (13.69% variance explained)
 
 **Individual Country Results:**
 
-| Country | β Coefficient | P-value | R² | Significance |
-|---------|---------------|---------|----|--------------|
-| UK | -0.000638 | 0.0905 | 0.4036 | Marginally significant |
-| India | 0.001420 | 0.1832 | 0.2739 | Not significant |
-| Nigeria | 0.001081 | 0.3770 | 0.1317 | Not significant |
-| US | 0.000014 | 0.4394 | 0.1025 | Not significant |
-| China | 0.000009 | 0.6935 | 0.0277 | Not significant |
-| Germany | 0.000093 | 0.8393 | 0.0074 | Not significant |
+| Country | β₀ (Intercept) | β₁ (Coefficient) | Intercept P-value | Coefficient P-value | R² | Significance |
+|---------|----------------|------------------|-------------------|---------------------|----|--------------|
+| UK | 2.26 | -0.000638 | 0.1014 | 0.0905 | 0.40 | Marginally significant |
+| India | -2.63 | 0.001420 | 0.3486 | 0.1832 | 0.27 | Not significant |
+| Nigeria | -0.12 | 0.001081 | 0.8621 | 0.3770 | 0.13 | Not significant |
+| US | -2.12 | 0.000014 | 0.4785 | 0.4394 | 0.10 | Not significant |
+| China | -1.43 | 0.000009 | 0.5017 | 0.6935 | 0.028 | Not significant |
+| Germany | -0.05 | 0.000093 | 0.9668 | 0.8393 | 0.007 | Not significant |
 
 **Non-linear Effects Test:**
 - **Linear β**: -0.000021
@@ -156,11 +159,12 @@ The significant effects in the US and Nigeria suggest that ICOs can drive busine
 **Key Findings:**
 - **No significant pooled effect** across all countries
 - **UK shows marginally significant negative effect**
+- **Most countries have negative intercepts**, indicating baseline employment decline
 - **No evidence of non-linear relationships**
 - **Low explanatory power** across all models
 
 **Interpretation:**
-The lack of significant effects suggests that VC funding may not directly translate to employment growth in the short term. The negative effect in the UK might reflect labor market dynamics or the nature of VC-funded companies (often technology-focused with different employment patterns).
+The lack of significant effects suggests that VC funding may not directly translate to employment growth in the short term. The negative effect in the UK might reflect labor market dynamics or the nature of VC-funded companies (often technology-focused with different employment patterns). The negative intercepts suggest that without VC funding, most countries would experience employment decline, highlighting the importance of other employment drivers.
 
 ---
 
@@ -202,7 +206,52 @@ The lack of significant effects suggests that VC funding may not directly transl
 - **All interaction terms show marginal significance**
 
 **Interpretation:**
-The legal framework significantly moderates the relationship between innovative funding and entrepreneurial development. The substantial R² improvement (15.4%) indicates that legal frameworks play a crucial role in determining how funding translates to development outcomes.
+The legal framework significantly moderates the relationship between innovative funding and entrepreneurial development. The substantial R² improvement (15.4%) indicates that legal frameworks play a crucial role in determining how funding translates to development outcomes. The negative interaction terms suggest that stronger legal frameworks may reduce the effectiveness of certain funding mechanisms, possibly due to regulatory constraints.
+
+---
+
+## Regression Equation Interpretations
+
+### Complete Model Specifications
+
+**Hypothesis 1: EBC → GDP Growth**
+```
+GDP Growth = β₀ + β₁(EBC) + ε
+```
+
+**Key Interpretations:**
+- **Nigeria**: GDP Growth = -12.27 + 163.52(EBC) + ε
+  - When EBC = 0, expected GDP growth = -12.27%
+  - Each unit increase in EBC associated with 163.52% increase in GDP growth
+- **US**: GDP Growth = -5.59 + 0.03(EBC) + ε
+  - When EBC = 0, expected GDP growth = -5.59%
+  - Each unit increase in EBC associated with 0.03% increase in GDP growth
+
+**Hypothesis 2: ICO → NRB Count**
+```
+NRB Count = β₀ + β₁(ICO) + ε
+```
+
+**Key Interpretations:**
+- **US**: NRB Count = 670,584.50 + 23,442.35(ICO) + ε
+  - When ICO = 0, expected NRB count = 670,584 businesses
+  - Each percentage point increase in ICO associated with 23,442 additional businesses
+- **Nigeria**: NRB Count = 9,597.32 + 2,838.69(ICO) + ε
+  - When ICO = 0, expected NRB count = 9,597 businesses
+  - Each percentage point increase in ICO associated with 2,839 additional businesses
+
+**Hypothesis 3: VC → Employment Growth**
+```
+Employment Growth = β₀ + β₁(VC) + ε
+```
+
+**Key Interpretations:**
+- **UK**: Employment Growth = 2.26 - 0.000638(VC) + ε
+  - When VC = 0, expected employment growth = 2.26%
+  - Each million USD increase in VC associated with 0.000638% decrease in employment growth
+- **India**: Employment Growth = -2.63 + 0.001420(VC) + ε
+  - When VC = 0, expected employment growth = -2.63%
+  - Each million USD increase in VC associated with 0.001420% increase in employment growth
 
 ---
 
