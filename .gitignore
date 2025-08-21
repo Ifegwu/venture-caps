@@ -168,8 +168,8 @@ cython_debug/
 # VS Code
 .vscode/
 
-# Data files (common formats)
-*.csv
+# Data files (common formats) - excluding research data and results
+# *.csv  # Commented out to allow tracking of research data and results
 *.xlsx
 *.xls
 *.json
@@ -226,17 +226,17 @@ config.ini
 secrets.json
 credentials.json
 
-# Output files
+# Output files - excluding research visualizations and documents
 output/
 results/
 figures/
 plots/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-*.pdf
+# *.png  # Commented out to allow tracking of research visualizations
+# *.jpg  # Commented out to allow tracking of research visualizations
+# *.jpeg  # Commented out to allow tracking of research visualizations
+# *.gif  # Commented out to allow tracking of research visualizations
+# *.svg  # Commented out to allow tracking of research visualizations
+# *.pdf  # Commented out to allow tracking of research documents
 
 # Documentation builds
 docs/_build/

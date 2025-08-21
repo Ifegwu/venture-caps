@@ -1,0 +1,8 @@
+,EBC_millions_usd,ICO_percent,VC_millions_usd,GDP_growth_percent,NRB_count,Employment_growth_percent,Legal_Framework_score
+EBC_millions_usd,1.0,-0.36,0.188,-0.241,0.897,-0.075,0.112
+ICO_percent,-0.36,1.0,-0.206,0.137,-0.345,0.255,-0.517
+VC_millions_usd,0.188,-0.206,1.0,0.154,0.579,-0.044,0.098
+GDP_growth_percent,-0.241,0.137,0.154,1.0,-0.066,0.493,0.166
+NRB_count,0.897,-0.345,0.579,-0.066,1.0,0.013,0.188
+Employment_growth_percent,-0.075,0.255,-0.044,0.493,0.013,1.0,0.009
+Legal_Framework_score,0.112,-0.517,0.098,0.166,0.188,0.009,1.0
